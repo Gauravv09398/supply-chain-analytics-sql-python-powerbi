@@ -1,0 +1,4 @@
+raw_data/
+*.pbix
+.venv/
+__pycache__/
